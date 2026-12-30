@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Not found</title>
+<p>Page not found. <a href="/dotboogi/">Go to Dotboogi</a></p>
+<script>
+  if (/^\/dotbugi(\/|$)/.test(location.pathname))
+    location.replace(location.pathname.replace('/dotbugi', '/dotboogi') + location.search + location.hash);
+</script>
+</html>
